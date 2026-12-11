@@ -1,0 +1,355 @@
+
+
+
+	body,
+	html {
+		margin: 0;
+		background-image: url("https://images.cruisec.net/images/imgdb/210879/db66f1a7425e5e4a5084b2b461e5f9de.png");
+		background-color: #FFFFFF;
+		background-repeat: no-repeat;
+	}
+
+	#mainpage {
+		margin: 0 auto;
+					max-width: 1440px;
+		
+				
+	}
+
+	#header {
+		background-image: url("");
+		background-color: #FFFFFF;
+		background-size: cover;
+		background-repeat: no-repeat;
+		background-position: center;
+
+		color: #6FA8DC;
+
+		font-family: 'robotolight', sans-serif;
+	}
+
+	#header>.cc_limit_width {
+		position: relative;
+	}
+
+	@media only screen and (min-width: 769px) {
+		#header>.cc_limit_width {
+			height: 180px;
+		}
+	}
+
+	#footer {
+		background-color: #FFFFFF;
+		color: #6FA8DC;
+
+		padding: 20px 5%;
+		box-sizing: border-box;
+	}
+
+	#footer.injected-content {
+		padding: 0;
+	}
+
+	#header_nav {
+		position: relative;
+		height: 29px;
+	}
+
+			#header_nav {
+			position: relative;
+			height: 27px;
+		}
+
+		#header_nav {
+			position: absolute;
+			bottom: 0px;
+			left: 0px;
+			width: 100%;
+		}
+
+		#menu {
+			bottom: 0px;
+			padding: 0px 12px;
+		}
+
+	
+	#menu {
+		background-color: #1B1F24;
+		z-index: 1000;
+
+					left: 0px;
+							right: 0px;
+						}
+
+
+
+	#header_logo,
+	.header_img,
+	#header_sub,
+	#header_lang_switch,
+	#header_telephone,
+	#header_openinghours,
+	.cc-header-add-content {
+		position: absolute;
+	}
+
+	#header_logo {
+					left: 10px;
+							top: 10px;
+			}
+
+	#header_telephone {
+					left: 50%;
+			transform: translateX(-50%);
+		
+				
+	}
+
+	#header_openinghours {
+					left: 50%;
+			transform: translateX(-50%);
+		
+					}
+
+		#header_img--1 {
+					right: 5%;
+							}
+		#header_img--2 {
+					right: 5%;
+							}
+	
+	#header_sub {
+		right: 5%;
+	}
+
+	#header_lang_switch {
+		padding: 5px 0px;
+		bottom: 0px;
+					right: 5%;
+				z-index: 1001;
+	}
+
+						#cc-header-add-content--1 {
+							left: 20px;
+										top: 2px;
+						}
+
+						
+	
+	/* Navigation */
+	/*Strip the ul of padding and list styling*/
+	ul {
+		list-style-type: none;
+		margin: 0;
+		padding: 0;
+		position: absolute;
+	}
+
+	/*Create a horizontal list with spacing*/
+	li {
+		display: inline-block;
+		float: left;
+	}
+
+	/*Style for menu links*/
+	li a {
+		display: block;
+		text-transform: none;
+		text-decoration: none;
+		transition: all 0.5s ease;
+		-webkit-transition: all 0.5s ease;
+		color: #6FA8DC;
+		padding: 5px 8px;
+		font-size: 14px;
+	}
+
+	li:hover a {
+		background: #6FA8DC;
+		color: #1B1F24;
+	}
+
+	/*Style for dropdown links*/
+	li:hover ul a {
+		text-align: left;
+		background: #1B1F24;
+		color: #6FA8DC;
+		padding: 5px 8px;
+	}
+
+	/*Hover state for dropdown links*/
+	li:hover ul a:hover {
+		background: #6FA8DC;
+		color: #1B1F24;
+	}
+
+	/*Hide dropdown links until they are needed*/
+	li ul {
+		display: none;
+		z-index: 100;
+	}
+
+	li span {
+		color: rgba(0, 102, 153, 1);
+	}
+
+	/*Make dropdown links vertical*/
+	li ul li {
+		display: block;
+		float: none;
+	}
+
+	/*Prevent text wrapping*/
+	li ul li a {
+		width: auto;
+		min-width: 100px;
+		padding: 0 20px;
+	}
+
+	/*Display the dropdown on hover*/
+	ul li a:hover+.hidden,
+	.hidden:hover {
+		display: block;
+	}
+
+	/*Style 'show menu' label button and hide it by default*/
+	.show-menu {
+		background-image: url("//www.cpm.cruise-ibe.com/header_cruisec/logo_nav.svg");
+		background-repeat: no-repeat;
+		display: none;
+		height: 40px;
+		width: 40px;
+		background-position: 20px;
+	}
+
+	/*Hide checkbox*/
+	input[type=checkbox] {
+		display: none;
+	}
+
+	#menu_lang_switch {
+		display: none;
+	}
+
+	#menu_call_button {
+		display: none;
+
+		background-image: url(https://images.cruisec.net/headers/icons/phone.svg);
+		background-size: 32px;
+		background-repeat: no-repeat;
+		background-position: center;
+	}
+
+	/*Show menu when invisible checkbox is checked*/
+
+	@media only screen and (max-width: 768px) {
+		#header {
+			height: auto;
+			background-image: none;
+		}
+
+		#header_nav {
+			position: static;
+			height: 40px;
+		}
+
+		#header_nav.double {
+			height: 80px;
+		}
+
+		#mainpage {
+			width: 100%;
+		}
+
+		.show-menu {
+			display: inline-block;
+			position: absolute;
+			bottom: 0px;
+		}
+
+		#show-menu:checked~#menu {
+			display: block !important;
+		}
+
+		#menu {
+			position: relative;
+			left: 0;
+			top: 40px;
+
+			display: none;
+			width: 100%;
+			z-index: 1000;
+		}
+
+		#header_nav.double #menu {
+			top: 80px;
+		}
+
+		#menu li {
+			float: none;
+			display: block;
+		}
+
+		#menu li a {
+			box-sizing: border-box;
+
+			display: block;
+			width: 100%;
+			padding: 8px 8px;
+			font-size: 15px;
+		}
+
+		#menu li ul {
+			display: none;
+			position: static;
+		}
+
+		#menu li:hover ul {
+			display: block;
+		}
+
+		#header_lang_switch {
+			display: none;
+		}
+
+		#menu_lang_switch {
+			display: block;
+		}
+
+		#header_openinghours,
+		#header_telephone {
+			position: static;
+			display: none;
+		}
+
+		#header_logo {
+			left: 50%;
+			top: 0%;
+			height: 100%;
+			transform: translateX(-50%);
+			max-width: calc(100% - 100px);
+		}
+
+		#header_logo img {
+			width: auto;
+			height: 100%;
+		}
+
+		.header_img {
+			display: none;
+		}
+
+		#menu_call_button {
+			display: block;
+			width: 40px;
+			height: 40px;
+			position: absolute;
+			bottom: 0px;
+			right: 10px;
+		}
+
+		.cc-header-add-content {
+			display: none;
+		}
+	}
+
+	@media only screen and (max-width: 500px) {}
